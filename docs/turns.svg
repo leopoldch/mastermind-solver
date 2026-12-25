@@ -1,0 +1,40 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 380' width='760' height='380' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>
+<rect width='760' height='380' rx='16' fill='#ffffff' stroke='#e6e6e6'/>
+<text x='32' y='44' font-size='20' font-weight='600' fill='#191919'>The code almost always falls in 5 or 6 turns</text>
+<text x='32' y='68' font-size='14' fill='#666666'>Share of games won in N turns, over 2,000 random games (5 positions, 8 colors)</text>
+<line x1='64' x2='728' y1='310.0' y2='310.0' stroke='#ececec'/>
+<text x='54' y='314.0' font-size='12' fill='#666666' text-anchor='end'>0%</text>
+<line x1='64' x2='728' y1='270.0' y2='270.0' stroke='#ececec'/>
+<text x='54' y='274.0' font-size='12' fill='#666666' text-anchor='end'>10%</text>
+<line x1='64' x2='728' y1='230.0' y2='230.0' stroke='#ececec'/>
+<text x='54' y='234.0' font-size='12' fill='#666666' text-anchor='end'>20%</text>
+<line x1='64' x2='728' y1='190.0' y2='190.0' stroke='#ececec'/>
+<text x='54' y='194.0' font-size='12' fill='#666666' text-anchor='end'>30%</text>
+<line x1='64' x2='728' y1='150.0' y2='150.0' stroke='#ececec'/>
+<text x='54' y='154.0' font-size='12' fill='#666666' text-anchor='end'>40%</text>
+<line x1='64' x2='728' y1='110.0' y2='110.0' stroke='#ececec'/>
+<text x='54' y='114.0' font-size='12' fill='#666666' text-anchor='end'>50%</text>
+<path d='M99.42857142857143 310V310.0Q99.42857142857143 308.5 100.92857142857143 308.5H121.92857142857143Q123.42857142857143 308.5 123.42857142857143 310.0V310Z' fill='#257de0'/>
+<text x='111.42857142857143' y='300.5' font-size='13' fill='#191919' text-anchor='middle'>0.1%</text>
+<text x='111.42857142857143' y='332' font-size='13' fill='#666666' text-anchor='middle'>2 turns</text>
+<path d='M194.28571428571428 310V310.0Q194.28571428571428 306.6 197.68571428571428 306.6H214.88571428571427Q218.28571428571428 306.6 218.28571428571428 310.0V310Z' fill='#257de0'/>
+<text x='206.28571428571428' y='298.6' font-size='13' fill='#191919' text-anchor='middle'>0.8%</text>
+<text x='206.28571428571428' y='332' font-size='13' fill='#666666' text-anchor='middle'>3 turns</text>
+<path d='M289.14285714285717 310V287.8Q289.14285714285717 283.8 293.14285714285717 283.8H309.14285714285717Q313.14285714285717 283.8 313.14285714285717 287.8V310Z' fill='#257de0'/>
+<text x='301.14285714285717' y='275.8' font-size='13' fill='#191919' text-anchor='middle'>6.5%</text>
+<text x='301.14285714285717' y='332' font-size='13' fill='#666666' text-anchor='middle'>4 turns</text>
+<path d='M384.0 310V167.0Q384.0 163.0 388.0 163.0H404.0Q408.0 163.0 408.0 167.0V310Z' fill='#257de0'/>
+<text x='396.0' y='155.0' font-size='13' fill='#191919' text-anchor='middle'>36.8%</text>
+<text x='396.0' y='332' font-size='13' fill='#666666' text-anchor='middle'>5 turns</text>
+<path d='M478.8571428571429 310V123.4Q478.8571428571429 119.4 482.8571428571429 119.4H498.8571428571429Q502.8571428571429 119.4 502.8571428571429 123.4V310Z' fill='#257de0'/>
+<text x='490.8571428571429' y='111.4' font-size='13' fill='#191919' text-anchor='middle'>47.6%</text>
+<text x='490.8571428571429' y='332' font-size='13' fill='#666666' text-anchor='middle'>6 turns</text>
+<path d='M573.7142857142858 310V282.6Q573.7142857142858 278.6 577.7142857142858 278.6H593.7142857142858Q597.7142857142858 278.6 597.7142857142858 282.6V310Z' fill='#257de0'/>
+<text x='585.7142857142858' y='270.6' font-size='13' fill='#191919' text-anchor='middle'>7.8%</text>
+<text x='585.7142857142858' y='332' font-size='13' fill='#666666' text-anchor='middle'>7 turns</text>
+<path d='M668.5714285714286 310V310.0Q668.5714285714286 308.5 670.0714285714286 308.5H691.0714285714286Q692.5714285714286 308.5 692.5714285714286 310.0V310Z' fill='#257de0'/>
+<text x='680.5714285714286' y='300.5' font-size='13' fill='#191919' text-anchor='middle'>0.2%</text>
+<text x='680.5714285714286' y='332' font-size='13' fill='#666666' text-anchor='middle'>8 turns</text>
+<line x1='64' x2='728' y1='310' y2='310' stroke='#c9c9c9'/>
+<text x='32' y='364' font-size='12' fill='#666666'>Average: 5.56 turns. Worst case: 8 turns.</text>
+</svg>

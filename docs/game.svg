@@ -1,0 +1,82 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 458' width='760' height='458' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>
+<rect width='760' height='458' rx='16' fill='#f4f1ea'/>
+<text x='32' y='44' font-size='20' font-weight='600' fill='#191919'>A game played by the AI</text>
+<text x='32' y='68' font-size='14' fill='#666666'>32,768 possible codes at the start, the code is found in 5 turns</text>
+<text x='32' y='112' font-size='13' fill='#666666'>Secret code</text>
+<circle cx='150' cy='107' r='15' fill='#e53935'/>
+<circle cx='194' cy='107' r='15' fill='#fdd835'/>
+<circle cx='238' cy='107' r='15' fill='#fdd835'/>
+<circle cx='282' cy='107' r='15' fill='#f48fb1'/>
+<circle cx='326' cy='107' r='15' fill='#2eaf4a'/>
+<text x='366' y='112' font-size='13' fill='#666666'>Feedback</text>
+<text x='476' y='112' font-size='13' fill='#666666'>Codes still possible</text>
+<line x1='32' x2='728' y1='132' y2='132' stroke='#e2ddd1'/>
+<text x='32' y='179' font-size='14' fill='#666666'>Turn 1</text>
+<circle cx='150' cy='174' r='15' fill='#e53935'/>
+<circle cx='194' cy='174' r='15' fill='#e53935'/>
+<circle cx='238' cy='174' r='15' fill='#2eaf4a'/>
+<circle cx='282' cy='174' r='15' fill='#1e88e5'/>
+<circle cx='326' cy='174' r='15' fill='#fdd835'/>
+<circle cx='374' cy='174' r='6' fill='#191919'/>
+<circle cx='392' cy='174' r='5.25' fill='#ffffff' stroke='#191919' stroke-width='1.5'/>
+<circle cx='410' cy='174' r='5.25' fill='#ffffff' stroke='#191919' stroke-width='1.5'/>
+<circle cx='428' cy='174' r='3' fill='#e2ddd1'/>
+<circle cx='446' cy='174' r='3' fill='#e2ddd1'/>
+<rect x='476' y='169' width='125.6' height='10' rx='4' fill='#257de0'/>
+<text x='611.6' y='179' font-size='14' fill='#191919'>3,510</text>
+<text x='32' y='235' font-size='14' fill='#666666'>Turn 2</text>
+<circle cx='150' cy='230' r='15' fill='#e53935'/>
+<circle cx='194' cy='230' r='15' fill='#2eaf4a'/>
+<circle cx='238' cy='230' r='15' fill='#e53935'/>
+<circle cx='282' cy='230' r='15' fill='#fb8c00'/>
+<circle cx='326' cy='230' r='15' fill='#8e24aa'/>
+<circle cx='374' cy='230' r='6' fill='#191919'/>
+<circle cx='392' cy='230' r='5.25' fill='#ffffff' stroke='#191919' stroke-width='1.5'/>
+<circle cx='410' cy='230' r='3' fill='#e2ddd1'/>
+<circle cx='428' cy='230' r='3' fill='#e2ddd1'/>
+<circle cx='446' cy='230' r='3' fill='#e2ddd1'/>
+<rect x='476' y='225' width='96.2' height='10' rx='4' fill='#257de0'/>
+<text x='582.2' y='235' font-size='14' fill='#191919'>518</text>
+<text x='32' y='291' font-size='14' fill='#666666'>Turn 3</text>
+<circle cx='150' cy='286' r='15' fill='#e53935'/>
+<circle cx='194' cy='286' r='15' fill='#26c6da'/>
+<circle cx='238' cy='286' r='15' fill='#f48fb1'/>
+<circle cx='282' cy='286' r='15' fill='#e53935'/>
+<circle cx='326' cy='286' r='15' fill='#1e88e5'/>
+<circle cx='374' cy='286' r='6' fill='#191919'/>
+<circle cx='392' cy='286' r='5.25' fill='#ffffff' stroke='#191919' stroke-width='1.5'/>
+<circle cx='410' cy='286' r='3' fill='#e2ddd1'/>
+<circle cx='428' cy='286' r='3' fill='#e2ddd1'/>
+<circle cx='446' cy='286' r='3' fill='#e2ddd1'/>
+<rect x='476' y='281' width='61.7' height='10' rx='4' fill='#257de0'/>
+<text x='547.7' y='291' font-size='14' fill='#191919'>54</text>
+<text x='32' y='347' font-size='14' fill='#666666'>Turn 4</text>
+<circle cx='150' cy='342' r='15' fill='#e53935'/>
+<circle cx='194' cy='342' r='15' fill='#fdd835'/>
+<circle cx='238' cy='342' r='15' fill='#26c6da'/>
+<circle cx='282' cy='342' r='15' fill='#fdd835'/>
+<circle cx='326' cy='342' r='15' fill='#2eaf4a'/>
+<circle cx='374' cy='342' r='6' fill='#191919'/>
+<circle cx='392' cy='342' r='6' fill='#191919'/>
+<circle cx='410' cy='342' r='6' fill='#191919'/>
+<circle cx='428' cy='342' r='5.25' fill='#ffffff' stroke='#191919' stroke-width='1.5'/>
+<circle cx='446' cy='342' r='3' fill='#e2ddd1'/>
+<rect x='476' y='337' width='21.3' height='10' rx='4' fill='#257de0'/>
+<text x='507.3' y='347' font-size='14' fill='#191919'>3</text>
+<text x='32' y='403' font-size='14' fill='#666666'>Turn 5</text>
+<circle cx='150' cy='398' r='15' fill='#e53935'/>
+<circle cx='194' cy='398' r='15' fill='#fdd835'/>
+<circle cx='238' cy='398' r='15' fill='#fdd835'/>
+<circle cx='282' cy='398' r='15' fill='#f48fb1'/>
+<circle cx='326' cy='398' r='15' fill='#2eaf4a'/>
+<circle cx='374' cy='398' r='6' fill='#191919'/>
+<circle cx='392' cy='398' r='6' fill='#191919'/>
+<circle cx='410' cy='398' r='6' fill='#191919'/>
+<circle cx='428' cy='398' r='6' fill='#191919'/>
+<circle cx='446' cy='398' r='6' fill='#191919'/>
+<rect x='476' y='393' width='10.7' height='10' rx='4' fill='#257de0'/>
+<text x='496.7' y='403' font-size='14' fill='#191919'>1</text>
+<circle cx='38' cy='440' r='5' fill='#191919'/><text x='50' y='444' font-size='12' fill='#666666'>right color, right position</text>
+<circle cx='212' cy='440' r='4.25' fill='#ffffff' stroke='#191919' stroke-width='1.5'/><text x='224' y='444' font-size='12' fill='#666666'>right color, wrong position</text>
+<text x='728' y='444' font-size='12' fill='#666666' text-anchor='end'>bars on a log scale</text>
+</svg>
